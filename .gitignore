@@ -6,3 +6,5 @@ dependencies.lock
 .secrets/
 secrets/
 .env
+__pycache__/
+*.pyc
