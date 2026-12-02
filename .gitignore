@@ -1,0 +1,8 @@
+build/
+managed_components/
+sdkconfig.old
+dependencies.lock
+*.log
+.secrets/
+secrets/
+.env
